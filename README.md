@@ -11,8 +11,5 @@ This project prints a large name pattern using `*` symbols.
 ## Why this project?
 Created to improve logical thinking and understand pattern design in Java.
 
-## Preview
-(Add output screenshot here)
-
 ## Author
 Tanish
